@@ -1,1 +1,0 @@
-For now, there are no more system interrupts services. 
