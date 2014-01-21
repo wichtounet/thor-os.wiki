@@ -4,4 +4,4 @@ It is currently a 64bit OS written in assembly and C++.
 
 If you want more information about this Operating System, you can read the following pages: 
 * [[Boot Process]]
-* [[System Interrupts]]
+* [[System Calls]]
