@@ -1,3 +1,9 @@
+Edit: Now the bootloader loads the kernel directly from the disk in FAT32. 
+
+TODO Review this page. 
+
+More up to date version: http://www.baptiste-wicht.com/2013/12/thor-os-boot-process/
+
 The boot of the operating system is made in several steps: 
 
 1. The bootloader (ASM) is started from 0x07C0 in memory
