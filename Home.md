@@ -6,3 +6,5 @@ If you want more information about this Operating System, you can read the follo
 * [[Boot Process]]
 * [[System Calls]]
 * [[Memory]]
+
+If you want to try it, read the [[Build]] page. 
