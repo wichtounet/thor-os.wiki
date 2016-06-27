@@ -14,7 +14,7 @@ and normally, Thor should be running.
 
 If you have any problem, open an issue on this project or contact me directly. 
 
-Build Bochs
+## Build Bochs
 ###########
 
 For some obscure reason, Bochs 2.6.8 does not work on Gentoo (and it is the only possible version for recent kernels). It is then necessary to build it from sources: 
