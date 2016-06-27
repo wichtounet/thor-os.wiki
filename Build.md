@@ -20,6 +20,6 @@ If you have any problem, open an issue on this project or contact me directly.
 For some obscure reason, Bochs 2.6.8 does not work on Gentoo (and it is the only possible version for recent kernels). It is then necessary to build it from sources: 
 
     svn co http://svn.code.sf.net/p/bochs/code/trunk/bochs bochs
-    ./configure --enable-all-optimizations --enable-idle-hack --enable-cdrom --enable-clgd54xx --enable-cpu-level=6 --enable-disasm --enable-e1000 --enable-gameport --enable-iodebug --enable-monitor-mwait --enable-ne2000 --enable-plugins --enable-pci --enable-pnic --enable-raw-serial --enable-sb16=linux --enable-usb --enable-usb-ohci --enable-usb-xhci --prefix=/usr --with-nogui --enable-avx --enable-debugger --enable-readline --enable-smp --enable-x86-64 --with-sdl --with-term --with-sdl --with-x --with-x11 LDFLAGS='-pthread'
+    ./configure --enable-all-optimizations --enable-idle-hack --enable-cdrom --enable-clgd54xx --enable-cpu-level=6 --enable-disasm --enable-e1000 --enable-gameport --enable-iodebug --enable-monitor-mwait --enable-ne2000 --enable-plugins --enable-pci --enable-pnic --enable-raw-serial --enable-sb16=linux --disable-usb --disable-usb-ohci --disable-usb-xhci --prefix=/usr --with-nogui --enable-avx --enable-debugger --enable-readline --enable-smp --enable-x86-64 --with-sdl --with-term --with-sdl --with-x --with-x11 LDFLAGS='-pthread'
     make -j9
     sudo make install
