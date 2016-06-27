@@ -23,3 +23,5 @@ For some obscure reason, Bochs 2.6.8 does not work on Gentoo (and it is the only
     ./configure --enable-all-optimizations --enable-idle-hack --enable-cdrom --enable-clgd54xx --enable-cpu-level=6 --enable-disasm --enable-e1000 --enable-gameport --enable-iodebug --enable-monitor-mwait --enable-ne2000 --enable-plugins --enable-pci --enable-pnic --enable-raw-serial --enable-sb16=linux --disable-usb --disable-usb-ohci --disable-usb-xhci --prefix=/usr --with-nogui --enable-avx --enable-debugger --enable-readline --enable-smp --enable-x86-64 --with-sdl --with-term --with-sdl --with-x --with-x11 LDFLAGS='-pthread'
     make -j9
     sudo make install
+
+Note that USB is disabled on purpose because there seems to be a bug on Bochs that makes it not load with them.
