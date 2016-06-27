@@ -1,5 +1,14 @@
 This page explains how to build the cross compiler for building and running Thor. 
 
+## On Gentoo
+
+On Gentoo, it's easier to create a cross-compilation chain and especially easier to have multiple cross compilation chains. 
+
+    sudo emerge crossdev
+    sudo mkdir -p /usr/local/portage-crossdev/profiles/
+    echo local-crossdev /usr/local/portage-crossdev/profiles/repo_name
+    PORTDIR_OVERLAY="/usr/local/portage-crossdev" crossdev -S --target x86_64-elf
+
 ## Download
 
 Download binutils and GCC
