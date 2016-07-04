@@ -25,3 +25,5 @@ For some obscure reason, Bochs 2.6.8 does not work on Gentoo (and it is the only
     sudo make install
 
 Note that USB is disabled on purpose because there seems to be a bug on Bochs that makes it not load with them.
+
+Moreover, it seems that on some computer, it is necessary to disable plugins, for some reasons...
