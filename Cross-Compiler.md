@@ -33,7 +33,7 @@ Download binutils and GCC
     cd build-gcc
     ../gcc-*/configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++
     make all-gcc
-    make all-target-libgcc
+    make all-target-libgcc CFLAGS_FOR_TARGET="-mcmodel=large"
     make install-gcc
     make install-target-libgcc
 
