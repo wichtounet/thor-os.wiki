@@ -7,7 +7,7 @@ Download binutils and GCC
     mkdir $HOME/src/
     cd $HOME/src/
     wget ftp://ftp.gnu.org/gnu/binutils/binutils-2.24.tar.gz
-    wget ftp://ftp.gnu.org/gnu/gcc/gcc-4.9.3/gcc-4.9.3.tar.gz
+    wget ftp://ftp.gnu.org/gnu/gcc/gcc-4.8.2/gcc-4.8.2.tar.gz
     tar xvzf binutils*
     tar xvzf gcc*
 
