@@ -25,7 +25,7 @@ Download binutils and GCC
     cd $HOME/src
     mkdir build-binutils
     cd build-binutils
-    ../binutils-*/configure --target=$TARGET --prefix="$PREFIX" --disable-nls
+    ../binutils-*/configure --target=$TARGET --prefix="$PREFIX" --disable-nls --disable-werror
     make -9
     make install
 
