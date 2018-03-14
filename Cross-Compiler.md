@@ -2,6 +2,8 @@ This page explains how to build the cross compiler for building and running Thor
 
 Before building the compiler, you need to install the GMP, MPFR and MPC support libraries. For Debian-based systems, including Ubuntu, you should install the packages libgmp-dev, libmpfr-dev and libmpc-dev. For RPM-based systems, including Fedora and SUSE, you should install gmp-devel, mpfr-devel and libmpc-devel (or mpc-devel on SUSE) packages.
 
+Note: This does not work anymore with GCC 6, you should compile with GCC 4.9 or GCC 5.0. 
+
 ## Download
 
 Download binutils and GCC
