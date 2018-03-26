@@ -1,3 +1,13 @@
+# Get the sources
+
+Simply use git to get the sources. 
+
+> git checkout --recursive https://github.com/wichtounet/thor-os.git
+
+Note: the --recursive option will checkout the submodules as well.
+
+# Build
+
 To build Thor-OS, you need a cross compiler. You need to follow these steps to build one: [[Cross-Compiler]]. 
 
 To run it you need either Qemu or Bochs. 
