@@ -34,6 +34,7 @@ Download binutils and GCC
     make install
 
 ## Build GCC
+### Required to have `libmpc-dev` So maybe do `sudo apt-get install libmpc-dev`
 
     cd $HOME/src
     mkdir build-gcc
